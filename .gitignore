@@ -1,0 +1,4 @@
+*.xlsx
+*.org
+!README.org
+*.py
